@@ -1,15 +1,14 @@
-//program in c to display the factorial of the series 1 2 3 4...n
 #include<stdio.h>
 int main()
 {
-	int n,i,factorial;
+	int i,n,factorial;
 	factorial=1;
-	printf("enter the number of items you wish to display in the series");
+	printf("enter the number of elements in the seris");
 	scanf("%d",&n);
-	
-	 for (i=1; i<=n; i++)
-	 {
-	 	 factorial=factorial*i;
-	 }
-	  printf("the factorial of the series is %d",&factorial);
+	for(i=1;i<=n;i++)
+	{
+		factorial=factorial*i;
+	}
+	printf("factorial of element is %d",factorial);
+	return 0;
 }

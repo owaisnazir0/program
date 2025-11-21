@@ -1,25 +1,31 @@
-//program in c to find the sum of diagonal elements
-#include<stdio.h>
-int main()
-{
-	int n,i,j,sum=o, a[10][10];
-	printf("enter order of square matrix");
-	scanf("%d",&n);
-	printf("enter elements of matrix /n");
-	for (i=0;i<n,i++)
-	{
-		for (j=0;j<n;j++)
-		{
-			scanf("%d",&a[i][j]);
+//Find the sum of all diagonal elements of a matrix.//
+#include <stdio.h>
+
+int main() {
+	int a[ 100 ][ 100 ], m, i, j, sum = 0; 
+	
+	printf( "Enter rank of matrix as 'm' (a square matrix, m x m): ");
+	scanf( "%d", &m );
+	
+	printf( "Enter elements of matrix row-wise:\n" );
+	for ( i = 0; i < m; i++ ) {
+		for ( j = 0; j < m; j++ ) {
+			scanf( "%d", &a[ i ][ j ] );
 		}
-		for (i=0;i<n-1;i++)
-		{
-			for (j=0;j<n-1;++)
-			
+	}
+	
+	printf( "Sum of diagnols: " );
+	for ( i = 0; i < m; i++ ) {
+		for ( j = 0; j < m; j++ ) {
+			if ( i == j ) {
+				sum = sum + a[ i ][ j ];
+			}
 		}
-		if i==j
-		sum=sum+a[i][j];
-		printf("sum of main diagonal=%d",sum);
-		return o;
+	}
+	
+	printf( "%d", sum );
+	
+	return 0;
 }
+
 

@@ -1,20 +1,16 @@
-#include <stdio.h>
-
-int main() {
-    int n;
-
-    // Ask user for the number of elements
-    printf("Enter the number of elements: ");
-    scanf("%d", &n);
-
-    int arr[n];  // Declare the array
-
-    // Input elements
-    printf("Enter %d integers:\n", n);
-    for (int i = 0; i < n; i++) {
-        scanf("%d", &arr[i]);
-    }
-
-    // Display array in reverse order
-    printf("Array in reverse order:\n
-
+#include<stdio.h>
+int main()
+{
+	int a[100],i,n;
+	printf("enter the elements");
+	scanf("%d",&n);
+		for(i=0;i<=n-1;i++)
+	{
+		scanf("%d",&a[i]);
+	}
+	for(i=n-1;i>=0;i--)
+		{
+		printf("%d\t",a[i]);
+	}
+	return 0;
+}

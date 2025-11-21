@@ -1,14 +1,13 @@
-//program in c to display the following series 2 4 8 16 32...n terms
 #include<stdio.h>
+#include<math.h>
 int main()
 {
-	int n,i,z;
-	printf("enter the number to be displayed");
+	int i,n,x;
+	printf("Enter the no. of terms youi want to be displayed: ");
 	scanf("%d",&n);
-	
-	for (i=2; i<=n; i++)
+	for(i=1;i<=n;i++)
 	{
-		 z=pow(2,i);
-		 printf("%d",z);
+		x=pow(2,i);
+		printf("%d ",x);
 	}
 }
